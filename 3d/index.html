@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache,no-store,must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<title>流星ブレイカー｜3Dシューティング</title>
+<meta name="description" content="ゆび一本であそべる3Dシューティング。うちゅうをとんで、巨大メカをたおそう！">
+<meta property="og:title" content="流星ブレイカー"><meta property="og:description" content="ゆび一本であそべる3Dシューティング"><meta property="og:type" content="website"><meta property="og:url" content="https://sorafjah.github.io/shooting/3d/"><meta property="og:image" content="https://sorafjah.github.io/shooting/3d/ogp.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#0a0e2a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23121a4a'/><path d='M32 8l8 26 14 12H40l-8 8-8-8H10l14-12z' fill='%236fe3ff'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2026-12-29a">
+</head>
+<body>
+<!-- build 2026-12-29a -->
+<canvas id="c"></canvas>
+<div id="edge"></div>
+<div id="hud" hidden>
+  <div id="shield" aria-label="シールド"></div>
+  <div id="boss" hidden><b></b><i><u></u></i></div>
+  <div id="score">0</div>
+  <div id="combo"></div>
+  <div id="pts"></div>
+  <button id="beam" aria-label="ギガビーム"><svg viewBox="0 0 100 100"><circle class="bg" cx="50" cy="50" r="44"/><circle class="gg" cx="50" cy="50" r="44" pathLength="100"/><path class="ic" d="M56 17 30 55h17l-5 28 28-41H53z"/></svg></button>
+  <div id="hint"></div>
+</div>
+<div id="banner"><b></b><span></span></div>
+<div id="fade"></div>
+<div id="corner"><button id="snd" aria-label="おと">♪</button><button id="help" aria-label="あそびかた">？</button></div>
+<div id="how" class="ov">
+  <h1><span><ruby>流星<rt>りゅうせい</rt></ruby></span>ブレイカー</h1>
+  <div class="cards">
+    <div class="card mv"><div class="pic" id="pmove"></div><p>うごかす</p></div>
+    <div class="card"><div class="pic" id="pauto"></div><p>こうげきは <em>じどう</em></p></div>
+    <div class="card"><div class="pic" id="pbeam"></div><p>たまったら <em>ビーム！</em></p></div>
+    <div class="card"><div class="pic" id="pdodge"></div><p><em class="ng">ピンク</em>は よける</p></div>
+  </div>
+  <button id="go" class="big" disabled>よみこみ<ruby>中<rt>ちゅう</rt></ruby>…</button>
+</div>
+<div id="cont" class="ov" hidden><h2>まだ いける！</h2><button id="goon" class="big"><i class="cd"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="43"/><circle id="cr" cx="50" cy="50" r="43" pathLength="100"/></svg><b id="cn">10</b></i>つづける</button><button id="quit" class="sub">おわる</button></div>
+<div id="res" class="ov" hidden><h2></h2><div id="stars"></div><div id="rs"></div><p id="nx"></p><div class="row"><button id="again" class="big">もう<ruby>一回<rt>いっかい</rt></ruby></button><button id="next" class="big alt"></button></div></div>
+<div id="turn"><svg viewBox="0 0 120 120"><rect x="38" y="14" width="44" height="78" rx="8"/><path d="M96 50a40 40 0 0 1-26 54M70 104l12-9M70 104l13 7"/></svg><p>よこむきに してね</p></div>
+<div id="ver">v2026-12-29a</div>
+<div id="ng" hidden><p>よみこめませんでした。<br>ネットの つながりを たしかめて、もういちど ひらいてください。</p><button onclick="location.reload()" class="big">もういちど</button></div>
+<script>window.addEventListener('error',function(e){if(!window.__game){document.getElementById('ng').hidden=false}},true)</script>
+<script type="module" src="js/main.js?v=2026-12-29a"></script>
+</body>
+</html>
